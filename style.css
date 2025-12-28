@@ -1,0 +1,102 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #6c757d;
+}
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.Quiz-section {
+  height: 100vh;
+  width: 100vw;
+}
+
+.container{
+  height: 90%;
+  width: 90%;
+  display: flex;
+  justify-content:center;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  color: white;
+  cursor: pointer;
+  text-align: center;
+  margin-top: 15%; 
+}
+
+.hide {
+  display: block;
+}
+
+#startbtn {
+  height: 2.5rem;
+  width: 8rem;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+  background-color: #e4eeaf;
+}
+
+.quiz {
+  height: 100%;
+  width: 100%;
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  color: white;
+  font-size: x-large;
+  /* display: none; */
+}
+
+#options:hover {
+  cursor: pointer;
+}
+
+.show-quiz {
+  height: 100%;
+  width: 100%;
+  display: none;
+}
+.tag {
+  font-size: 2.5rem;
+}
+
+.btn button {
+  width: 8rem;
+  height: 2.5rem;
+  border-radius: 10px;
+  font-size: large;
+  color: white;
+  background: #000;
+}
+.result {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: large;
+  gap: 2rem;
+}
+
+.result button {
+  height: 2.5rem;
+  width: 8rem;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+  background-color: #e4eeaf;
+}
+.resultshow {
+  height: 100%;
+  width: 100%;
+  display: none;
+}
